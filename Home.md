@@ -1,58 +1,20 @@
-# MentionMe 1.0 for MyBB 1.6.x
-### a plugin that allows Twitter-style @mention tags and supports MyAlerts if installed on the board
+# MentionMe 1.5 for MyBB 1.6.x
+### a plugin that allows Twitter-style @mention tags and supports MyAlerts if installed
 
-There isn't much to wiki so I will just put all the info on this page until that becomes a problem.
+To my knowledge, this is the first MyBB mention/tagging plugin to integrate with MyAlerts. There are many more improvements to be made, but MentionMe is already gainin quick a bit of steam. With 1.5 came advanced matching, but it isn't where it should be just yet. I am still trying to think of a way to make it lighter.
 
-## Installation
+Thanks for checking out this project and thanks to all of those who have installed this on their forums and especially those who have given me much-needed feedback and advice.
 
-Copy all the files in the upload directory to the root directory of your forum and then Install & Activate the plugin in Admin CP.
+Here are some links to more wiki pages:
 
-The plugin is designed to operate immediately by default.
+[Installation](https://github.com/WildcardSearch/MentionMe/wiki/Installation)
 
-## ACP options
+[Technical Information](https://github.com/WildcardSearch/MentionMe/wiki/Technical)
 
-There is one setting added to the MyAlerts settingsgroup (if available) which allows global on/off for the mention alerts.
+[Tag Usage](https://github.com/WildcardSearch/MentionMe/wiki/Usage)
 
-## UCP options
+[Support](https://github.com/WildcardSearch/MentionMe/wiki/Support)
 
-There is one additional checkbox added in UCP -> Alert Settings for the mention alerts that allows users to enable/disable mention alerts. To provide this functionality, an index has been added to myalerts_settings which is stored in the database table mybb_users. This index is initially set to enable mention alerts for all users by default.
-
-## Usage
-
-To alert another user with a mention, just precede that users name (spelling is important) with an @ symbol.
-
-@Shade
-
-The username will be displayed as a link to that user's account profile and an alert will be sent (if appropriate) to the user who was mentioned.
-
-If the username contains a space, or punctuation becomes an issue just use double quotes around the username.
-
-@"User name"
-Hi, @"newguy", and welcome to my forum! :)
-
-## Removal
-
-Uninstall the plugin in ACP and remove the files from your server.
-
-inc/plugins/mention.php
-inc/languages/mention.lang.php
-
-## Upgrade
-
-If there are upgrades that will require more than just uploading the new files then upgrade instructions will be included in that release and the main version number will increment. For all minor and maintenance point upgrades, just copy the new files into the root directory of your forum overwriting any existing files.
-
-## Support
-
-I make no guarantees of support, but will always try.
-
-For help with usage make a thread on community.mybb.com
-
-Report bugs/issues here. Collaborate here.
-
-Download the official releases from mods.mybb.com
-
-Download the latest (sometimes experimental) versions here on GitHub.
-
-**If MyAlerts isn't installed on the forum before installation of this plugin alerts will not work until you have uninstalled and reinstalled this plugin.**
-
-**If MyAlerts isn't installed on the forum at the time of installation, no ACP setting will be created and no alert hooks will be added**
+Remember that you can always fork this repo and add your own enhancements. Send me a pull request and I will give it a look.
+Cheers,
+Wildcard
