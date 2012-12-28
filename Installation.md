@@ -6,12 +6,23 @@ The plugin is designed to operate immediately by default.
 
 Uninstall the plugin in ACP and remove the files from your server.
 
-inc/plugins/mention.php
-inc/languages/mention.lang.php
-
 ## Upgrade
 
-If there are upgrades that will require more than just uploading the new files then upgrade instructions will be included in that release and the main version number will increment. For all minor and maintenance point upgrades, just copy the new files into the root directory of your forum overwriting any existing files.
+Specific upgrade instructions will be provided for all official releases. When downloading the latest version from GitHub always perform a full upgrade.
+
+### Full Upgrade
+
+1. Uninstall the plugin
+2. Overwrite the existing files
+3. Install & Activate the plugin in ACP
+
+### Quick Upgrade
+
+When specifically instructed to do so by the official release info, you may perform a quick upgrade. Simply install the new files overwriting any existing files and the plugin will continue to work without losing any settings or data.
+
+###1.0-1.5
+
+This upgrade adds a setting for advanced matching and therefore requires a [full upgrade](https://github.com/WildcardSearch/MentionMe/wiki/Installation#full_upgrade)
 
 **If MyAlerts isn't installed on the forum before installation of this plugin alerts will not work until you have uninstalled and reinstalled this plugin.**
 
