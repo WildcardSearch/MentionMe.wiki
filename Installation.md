@@ -20,7 +20,7 @@ Specific upgrade instructions will be provided for all official releases. When d
 
 When specifically instructed to do so by the official release info, you may perform a quick upgrade. Simply install the new files overwriting any existing files and the plugin will continue to work without losing any settings or data.
 
-##1.0-1.5
+##1.0 -> 1.5
 
 This upgrade adds a setting for advanced matching and therefore requires a full upgrade.
 
