@@ -22,7 +22,7 @@ When specifically instructed to do so by the official release info, you may perf
 
 ##1.0-1.5
 
-This upgrade adds a setting for advanced matching and therefore requires a [full upgrade](https://github.com/WildcardSearch/MentionMe/wiki/Installation#full_upgrade)
+This upgrade adds a setting for advanced matching and therefore requires a full upgrade.
 
 **If MyAlerts isn't installed on the forum before installation of this plugin alerts will not work until you have uninstalled and reinstalled this plugin.**
 
