@@ -8,7 +8,7 @@ Uninstall the plugin in ACP and remove the files from your server.
 
 #Upgrade
 
-Specific upgrade instructions will be provided for all official releases. When downloading the latest version from GitHub always perform a full upgrade.
+Specific upgrade instructions will be provided for all official releases. When downloading the latest version from GitHub always perform a [full upgrade][#removal].
 
 ##Full Upgrade
 
