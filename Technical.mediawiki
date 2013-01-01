@@ -13,12 +13,14 @@ A short list of changes MentionMe makes and the methods that it uses.
 
 The MyBB release package now contains one unnecessary file, patches-mention_codebutton.xml, which is for those who use the patches plugin to instantly add a code button for mentions.
 
-*inc
-**plugins
-***mention.php
-***MentionMe
-****mention_alerts.php
-****mention_install.php
-**languages
-***english
-****mention.lang.php
+* inc
+** plugins
+*** mention.php
+
+*** MentionMe
+**** mention_alerts.php
+**** mention_install.php
+
+** languages
+*** english
+**** mention.lang.php
