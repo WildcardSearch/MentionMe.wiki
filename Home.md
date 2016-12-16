@@ -1,4 +1,4 @@
-# MentionMe for MyBB 1.6.x
+# MentionMe for MyBB 1.8.x
 *a plugin that allows Twitter-style @mention tags and supports MyAlerts if installed*
 
 ##About
