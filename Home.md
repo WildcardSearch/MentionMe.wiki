@@ -6,9 +6,7 @@
 
 > To my knowledge, this is the first MyBB mention/tagging plugin to integrate with [MyAlerts](https://github.com/euantor/MyAlerts). There are many more improvements to be made, but MentionMe is already gaining quite a bit of steam . . .
 
-Since then MentionMe has seen several minor and maintenance point upgrades and one major version increase. This plugin is lighter and more feature packed than ever. MentionMe caches frequent visitors user info so that queries aren't needed and your forum doesn't get slowed down.
-
-You can now enchance MentionMe by adding a mention/tagging codebutton to the MyBB editor with a single click or add a new postbit button to mention users when they post.
+Since then MentionMe has seen several minor and maintenance point upgrades and two major version increases. This plugin is even lighter and yet more feature packed than ever. MentionMe makes use of caching and smart initialization so that your forum doesn't get slowed down.
 
 All-in-all, MentionMe is the optimal solution for tagging in a MyBB forum.
 
@@ -28,7 +26,7 @@ For help with usage make a thread on community.mybb.com
 
 Report bugs/issues here. Collaborate here.
 
-Download the official releases from mods.mybb.com
+Download the official releases from mybb.com
 
 Download the latest (sometimes experimental) versions here on GitHub.
 
