@@ -1,7 +1,7 @@
 A short list of changes MentionMe makes and the methods that it uses.
 
 ##Changes
-* One setting group and seven settings created.
+* One setting group and twelve settings created.
 * Three templates created
 * One task `mentionme_namecache.php` created
 * One cache entry is used during the life of the installation and is cleaned and removed upon uninstall
@@ -12,7 +12,8 @@ MentionMe never adds a hook unnecessarily. Each listed hook is only added if the
     <li>parse_message</li>
     <li>showthread_start (setting 'mention_add_postbit_button')</li>
     <li>postbit (setting 'mention_add_postbit_button')</li>
-    <li>xmlhttp (setting 'mention_add_postbit_button')</li>
+    <li>xmlhttp (setting 'mention_add_postbit_button' OR 'mention_autocomplete')</li>
+    <li>global_intermediate (setting 'mention_autocomplete')</li>
     <li>MyAlerts Integrated Installations
         <ul>
             <li>datahandler_post_update</li>
@@ -79,19 +80,10 @@ MentionMe never adds a hook unnecessarily. Each listed hook is only added if the
                     <li>jquery.caret.min.js</li>
                 </ul>
             </li>
-            <li>js_cursor_position
-                <ul>
-                    <li>cursor_position.js</li>
-                    <li>selection_range.js</li>
-                    <li>string_splitter.js</li>
-                </ul>
-            </li>
             <li>MentionMe
                 <ul>
                     <li>autocomplete.js</li>
                     <li>autocomplete.min.js</li>
-                    <li>autocomplete.sceditor.js</li>
-                    <li>autocomplete.sceditor.min.js</li>
                     <li>thread.js</li>
                     <li>thread.min.js</li>
                     <li>thread_multi.js</li>
