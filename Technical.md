@@ -1,12 +1,12 @@
 A short list of changes MentionMe makes and the methods that it uses.
 
-##Changes
+## Changes
 * One setting group and twelve settings created.
 * Three templates created
 * One task `mentionme_namecache.php` created
 * One cache entry is used during the life of the installation and is cleaned and removed upon uninstall
 
-##Hooks
+## Hooks
 MentionMe never adds a hook unnecessarily. Each listed hook is only added if the current script uses the hook and any mitigating factors (settings/conditions) validate:
 <ul>
     <li>parse_message</li>
@@ -24,7 +24,7 @@ MentionMe never adds a hook unnecessarily. Each listed hook is only added if the
     </li>
 </ul>
 
-##File List
+## File List
 <ul>
     <li>inc
         <ul>
