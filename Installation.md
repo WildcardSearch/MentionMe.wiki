@@ -1,3 +1,6 @@
+# Requirements
+The PHP extension `mbstring` must be installed in order to use this plugin.
+
 # Installation
 Installation of this plugin is basic:
 
