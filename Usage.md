@@ -14,14 +14,6 @@ Hi, @"newguy", and welcome to my forum! :)`
 
 Double quotes ", single quotes ' and backticks ` can be used.
 
-## Advanced Matching
-
-With advance matching user names that contain spaces will work correctly without quotes.
-
-`@User name with spaces`
-
-**Warning:** Advanced Matching may use more system resources and is disabled by default.
-
 ## Notes
 
 This tag is case insensitive, ignores surrounding punctuation and works well with others.
