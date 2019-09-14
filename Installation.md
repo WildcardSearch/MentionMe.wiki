@@ -18,3 +18,51 @@ Unless otherwise specified, all upgrades will consist of the following steps:
 
 # Removal
 Uninstall the plugin in ACP and remove [all of the files](https://github.com/WildcardSearch/MentionMe/wiki/Technical#file-list) from your server.
+
+# Popup Adjustments
+
+As of MentionMe 3.2.12, you can now perform slight adjustments to the popup menu's position.
+
+## SCEditor
+
+Use the following script to adjust the `top` and `left` position:
+
+```html
+<script type="text/javascript">
+var MentionMe = (function(m) {
+	m.customSCEditorContainerOffset = {
+		left: -3,
+		top: 2,
+	};
+
+	return m;
+})(MentionMe || {});
+</script>
+
+{$mentionAutocomplete}
+```
+
+NOTE: `{$mentionAutocomplete}` shown to illustrate positioning and should not be included.
+
+## Text Area (Quick Reply)
+
+Use the following script to adjust the `top` and `left` position:
+
+```html
+<script type="text/javascript">
+var MentionMe = (function(m) {
+	m.customTextAreaContainerOffset = {
+		left: -3,
+		top: 2,
+	};
+
+	return m;
+})(MentionMe || {});
+</script>
+
+{$mentionAutocomplete}
+```
+
+NOTE: `{$mentionAutocomplete}` shown to illustrate positioning and should not be included.
+
+customTextAreaContainerOffset
