@@ -64,5 +64,3 @@ var MentionMe = (function(m) {
 ```
 
 NOTE: `{$mentionAutocomplete}` shown to illustrate positioning and should not be included.
-
-customTextAreaContainerOffset
